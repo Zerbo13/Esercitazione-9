@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Esercitazione Flexbox e Progress Bar</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-container">
+      <section class="section">
+        <h2>1. Tre elementi in riga</h2>
+        <div class="flex-row">
+          <div class="box">Elemento 1</div>
+          <div class="box">Elemento 2</div>
+          <div class="box">Elemento 3</div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>2. Cinque elementi in riga e allineati al centro</h2>
+        <div class="flex-row flex-center">
+          <div class="box">Uno</div>
+          <div class="box">Due</div>
+          <div class="box">Tre</div>
+          <div class="box">Quattro</div>
+          <div class="box">Cinque</div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>3. Tre elementi in colonna e allineati al centro</h2>
+        <div class="flex-column flex-column-center">
+          <div class="box">Colonna 1</div>
+          <div class="box">Colonna 2</div>
+          <div class="box">Colonna 3</div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>4. Quattro elementi in colonna e allineati a destra</h2>
+        <div class="flex-column flex-column-right">
+          <div class="box">Destra 1</div>
+          <div class="box">Destra 2</div>
+          <div class="box">Destra 3</div>
+          <div class="box">Destra 4</div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>5. Progress bar animate con Bootstrap</h2>
+        <div class="flex-row flex-center">
+          <div class="progress-card">
+            <div class="progress-label-row">
+              <span>HTML</span>
+              <span>85%</span>
+            </div>
+            <div class="progress progress-bar-custom">
+              <div
+                class="progress-bar bg-primary animated-bar"
+                role="progressbar"
+                style="--target: 85%"
+              ></div>
+            </div>
+          </div>
+
+          <div class="progress-card">
+            <div class="progress-label-row">
+              <span>CSS</span>
+              <span>75%</span>
+            </div>
+            <div class="progress progress-bar-custom">
+              <div
+                class="progress-bar bg-success animated-bar"
+                role="progressbar"
+                style="--target: 75%"
+              ></div>
+            </div>
+          </div>
+
+          <div class="progress-card">
+            <div class="progress-label-row">
+              <span>JS</span>
+              <span>65%</span>
+            </div>
+            <div class="progress progress-bar-custom">
+              <div
+                class="progress-bar bg-warning animated-bar"
+                role="progressbar"
+                style="--target: 65%"
+              ></div>
+            </div>
+          </div>
+
+          <div class="progress-card">
+            <div class="progress-label-row">
+              <span>Bootstrap</span>
+              <span>90%</span>
+            </div>
+            <div class="progress progress-bar-custom">
+              <div
+                class="progress-bar bg-info animated-bar"
+                role="progressbar"
+                style="--target: 90%"
+              ></div>
+            </div>
+          </div>
+
+          <div class="progress-card">
+            <div class="progress-label-row">
+              <span>UX</span>
+              <span>80%</span>
+            </div>
+            <div class="progress progress-bar-custom">
+              <div
+                class="progress-bar bg-danger animated-bar"
+                role="progressbar"
+                style="--target: 80%"
+              ></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>
